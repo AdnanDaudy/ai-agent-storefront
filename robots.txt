@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adnandaudy.github.io/ai-agent-storefront/sitemap.xml
